@@ -43,23 +43,6 @@ Artificial Intelligence, Machine Learning, and Backend Development
 
 </div>
 
----
-
-# 🚀 Featured Projects
-
-### 🤖 Ghost AI Voice Assistant
-AI-powered voice assistant built with Python that can open applications, search the web, give weather updates, and respond to voice commands.
-
-🔗 Repository  
-https://github.com/Subhampatra989/Ghost
-
----
-
-### 🌐 Developer Portfolio
-Modern portfolio website built using React, Tailwind CSS, and Vite with smooth animations and responsive design.
-
-🔗 Live Website  
-https://portfolio-bice-beta-16.vercel.app
 
 ---
 
